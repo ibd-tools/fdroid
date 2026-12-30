@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?><fdroid><repo icon="icon.png" name="IBD Health" pubkey="308204f2308202daa003020102020900a8c614ff94fb4531300d06092a864886f70d01010b050030263110300e060355040b1307462d44726f696431123010060355040313096962642d746f6f6c733020170d3236313232373031313535345a180f32303534303531343031313535345a30263110300e060355040b1307462d44726f696431123010060355040313096962642d746f6f6c7330820222300d06092a864886f70d01010105000382020f003082020a02820201009bba15861d1dc93549d35c85502de8c2f1b43102c03c294fc8d93982fc1fdb552d594520ccb1f463dba1411e245bdef6b4cd37c34408fbff8cb3c4e7ae0e9b5b052d34ea1211c01d66da05be36bd6e940026e93836f4f4a9057a4caefc6ab8e75e5a7f708c4676dd766cf19d71cfca6c18bbb7ed8e2dc44c0a8e943ee423d5ae4180c843dd604748a59234427a2cc65109f2c8f7d446d7a07049016a79eecd6d96960ffbe034f8643d32dc8db1fdf4012ff859f7ebf62d3fd7931a8caae5e827403f2a2605ac70da9bce339d1b4ea2a1d82c3041d0d650038dfba3a9ed1d54c008dcbb86a0d3f979072b0b872813f40ee4aa7f8f4cd9de831405d20339446e975f0c3a53bc848ee74040a4e292deba652461ce64e893b03bff13aa984865b7838e5858e36208b688af28178af943c1f4fbd622f5342045097dfe965390a54ad11fcf3c798aebddd9c0ffe12646ecb3d83e037395544a680408892c059ce493e36e9ea137259e9e8a9e4604676ae39d794c603acb81b4ec59a1b722a0af07cf1f7c30d218015dbb1b630fc627b964f7d52f2d752ef9c40a240cf7826b18969b733ac2d068736ea0d31bd2e5cce88473f78944539e50da7c0abdbd6b24cadc85b7354d1ad8e57fc4199d0b23f9c9bea5b7ec3816429883ca717bf946a75f1efed6827b97d4a3dbfea56d3b3185a2ac95d5b3c874764116efc8d977479e5e8dc99f0203010001a321301f301d0603551d0e04160414ba5d389ed76b9bfde87171440d81b37f1d10c6c3300d06092a864886f70d01010b050003820201000ef1a08c3d6fa5f98fea3788beab22a3b21f18d83fede21c4942d3ef506ebcd5861c82cd3fa7f96a9970d0db4bdc1f40fe43822a66682a4562e5bb1c7795b321ab3e32cb0d4b83f64dad284452eaa64d8d5b12ada739d2e68f54330242e399003e523849b4f86a7c73621bdb4a8e285298ce69e3a729d26539e2ebe0692d8020044623ba8e503973b22bb0715b85b703d11b3b95bcd9c66c11ecd213c1be7bb1ee7e3b0176ff2d7c7ad6d954a8d1b389fdfff49609354056b71ab5d6472818c2be9ea67d75bf8eb527a29299b700e225d3d6053d6aa0b7927f451ecf72de87e1ec9f8b088e36953ac6e26f6ce481492f6ff038455f2cce11135016e73382e5c77c89bef9779fdfa8f402287b097f534ceacfda1ec146a258e799da8fcb8fa8178122fd1c4a23eab5032d570a751a44bb96a0fa4aa6e07142c76e30c221b773e33bb006ed6560215140120bde6bec5853dc41ec14a94c0d7e6749ed677c0f2405dca635ad7b52576cbf86f15a015be8a09b34473d7777c1f3d2b82e656f4a78e82c65a9ebc733f1ca6143ebfddd6279327b8516132409d493aeca8aca266b71eb2c3dbc94b7044be7d61591cd8e907f80b0e3e72e475c871470f7750a6f1cb05d4b66b8102d63c06ae99a9a453ed67305f0ebbd0d0143b9172afe54919a3efc7046aa2f44f7c5dfa4538e60af22264942b45933aac5093c8827e2437a17fad886" timestamp="1798667171" url="https://ibd-tools.github.io/fdroid/repo" version="20002"><description>The releases of IBD Health, signed by the developer. Not run by f-droid.org.</description></repo><application id="io.github.ibd_tools.ibdhealth"><id>io.github.ibd_tools.ibdhealth</id><added>2026-12-30</added><lastupdated>2026-12-30</lastupdated><name>IBD Health</name><summary>Lab results, bowel movements, HRV and trends – offline on your device</summary><desc>IBD Health brings lab results, a bowel movement diary and body data together in one app and shows how they change over time. Data is processed on your device: no network permission, no Google Play Services, no tracking.
+
+&lt;b&gt;Lab results&lt;/b&gt;
+* Reads lab results from Health Connect (medical records in FHIR format)
+* Parameters grouped by category, search by name or LOINC, filter for out-of-range values
+* Charts with reference range, therapy periods taken from medications in Health Connect and from your own entries
+* Show several parameters together, build your own sets, correlation heatmap
+* Robust statistics on trends and jumps
+* Add values by hand, create your own parameters, assign LOINC codes
+
+&lt;b&gt;Importing lab reports&lt;/b&gt;
+* From PDF, photo or the built-in document scanner
+* Fully offline text recognition with PaddleOCR (ONNX Runtime); the text layer of a PDF is read directly where present
+* Every row is shown for review before anything is saved
+* Reviewed values can be written to Health Connect and, as CSV, to a folder you choose
+* Made for German-language lab reports; English ones are read too, with more rows to confirm
+* User interface in German and English (switchable in the settings)
+
+&lt;b&gt;Bowel movements, symptoms, flares&lt;/b&gt;
+* Log bowel movements on the Bristol scale, with blood, mucus and notes
+* Mark days without a bowel movement or without symptoms with one tap
+* Two home screen widgets
+* Record symptoms with severity, fatigue from 0 to 4, and flare periods
+* Optionally be asked about symptoms once a day
+* Summaries by day, week and month
+* CSV backup to the chosen folder
+
+&lt;b&gt;Body data and HRV&lt;/b&gt;
+* Heart rate, resting heart rate, HRV, oxygen saturation, steps, distance, calories, sleep and weight from Health Connect, e.g. from a watch via Gadgetbridge
+* HRV measurement with a Polar H10 chest strap over Bluetooth: RMSSD, Poincaré plot, frequency domain, history
+* Body Energy: an estimated daily curve from heart rate, sleep, HRV and steps (calculation from OpenVitals)
+* HRV measurements can be written to Health Connect
+
+&lt;b&gt;Reports and doctor's visits&lt;/b&gt;
+* Store doctor's letters, endoscopy, imaging and other documents
+* History for each type of examination with the results you entered
+* Create and share a PDF summary for a visit
+* Note questions for the next visit and a short profile of your illness
+
+&lt;b&gt;Medications and reminders&lt;/b&gt;
+* Record doses with one tap, with your own rhythm and an optional induction
+* Get reminded of doses and check-ups; the lock screen only says “Reminder”
+* Optionally add dates to a calendar, without the name of the medication
+* You enter the intervals yourself, the app suggests none
+
+&lt;b&gt;Backup and protection&lt;/b&gt;
+* Encrypted backup, by hand or automatically when the app is opened. If you lose the password, the data in the backup is lost.
+* App lock with fingerprint, face or device PIN (widgets stay visible)
+* Deleted items can be restored for 30 days
+
+&lt;b&gt;Insights&lt;/b&gt;
+* Lab, body and diary series on a shared time axis
+* Weekly overview and adjustable thresholds for unusual changes
+
+&lt;b&gt;Important&lt;/b&gt;
+IBD Health is not a medical device and does not replace medical advice. Statistics and markings can be wrong or incomplete, and text recognition makes mistakes. Do not base decisions about diagnosis or therapy on it.
+
+&lt;b&gt;Requirements&lt;/b&gt;
+Android 14 or newer. Lab results require a Health Connect version on your device that supports medical records. You grant each permission for health data, camera, Bluetooth, calendar and notifications yourself.
+
+This material contains content from LOINC (http://loinc.org), © Regenstrief Institute, Inc., available under the LOINC license (http://loinc.org/license).
+</desc><license>AGPL-3.0-only</license><categories>Health Manager</categories><category>Health Manager</category><web></web><source>https://github.com/ibd-tools/ibd-health</source><tracker>https://github.com/ibd-tools/ibd-health/issues</tracker><changelog>https://github.com/ibd-tools/ibd-health/blob/HEAD/CHANGELOG.md</changelog><author>ibd-tools</author><marketversion></marketversion><marketvercode>11</marketvercode><antifeatures>NonFreeAssets</antifeatures><package><version>1.10</version><versioncode>11</versioncode><apkname>ibd-health-1.10.apk</apkname><hash type="sha256">eba0f6c99736a6bfc219953690c27531b8471852d613311d75a90d22d81314ca</hash><size>87595873</size><sdkver>34</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-30</added><sig>fe901aa3d0bcae7951615cd6e611e2c5</sig><permissions>BLUETOOTH_CONNECT,BLUETOOTH_SCAN,CAMERA,POST_NOTIFICATIONS,READ_CALENDAR,RECEIVE_BOOT_COMPLETED,USE_BIOMETRIC,WRITE_CALENDAR,health.READ_DISTANCE,health.READ_HEALTH_DATA_HISTORY,health.READ_HEART_RATE,health.READ_HEART_RATE_VARIABILITY,health.READ_MEDICAL_DATA_LABORATORY_RESULTS,health.READ_MEDICAL_DATA_MEDICATIONS,health.READ_OXYGEN_SATURATION,health.READ_RESTING_HEART_RATE,health.READ_SLEEP,health.READ_STEPS,health.READ_TOTAL_CALORIES_BURNED,health.READ_WEIGHT,health.WRITE_HEART_RATE_VARIABILITY,health.WRITE_MEDICAL_DATA,io.github.ibd_tools.ibdhealth.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a</nativecode></package><package><version>1.9</version><versioncode>10</versioncode><apkname>ibd-health-1.9.apk</apkname><hash type="sha256">cf334073883519bed31147101777fd0ff9f3bc53b6dd6860e93d62e98183c723</hash><size>87559009</size><sdkver>34</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-30</added><sig>fe901aa3d0bcae7951615cd6e611e2c5</sig><permissions>BLUETOOTH_CONNECT,BLUETOOTH_SCAN,CAMERA,POST_NOTIFICATIONS,READ_CALENDAR,RECEIVE_BOOT_COMPLETED,USE_BIOMETRIC,WRITE_CALENDAR,health.READ_DISTANCE,health.READ_HEALTH_DATA_HISTORY,health.READ_HEART_RATE,health.READ_HEART_RATE_VARIABILITY,health.READ_MEDICAL_DATA_LABORATORY_RESULTS,health.READ_MEDICAL_DATA_MEDICATIONS,health.READ_OXYGEN_SATURATION,health.READ_RESTING_HEART_RATE,health.READ_SLEEP,health.READ_STEPS,health.READ_TOTAL_CALORIES_BURNED,health.READ_WEIGHT,health.WRITE_HEART_RATE_VARIABILITY,health.WRITE_MEDICAL_DATA,io.github.ibd_tools.ibdhealth.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a</nativecode></package><package><version>1.8</version><versioncode>9</versioncode><apkname>ibd-health-1.8.apk</apkname><hash type="sha256">c8509b59a8afd8971f83253c7d4e7259afd2353fab12649d8b4750ec98d8d6bc</hash><size>87526241</size><sdkver>34</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-30</added><sig>fe901aa3d0bcae7951615cd6e611e2c5</sig><permissions>BLUETOOTH_CONNECT,BLUETOOTH_SCAN,CAMERA,POST_NOTIFICATIONS,READ_CALENDAR,RECEIVE_BOOT_COMPLETED,USE_BIOMETRIC,WRITE_CALENDAR,health.READ_DISTANCE,health.READ_HEALTH_DATA_HISTORY,health.READ_HEART_RATE,health.READ_HEART_RATE_VARIABILITY,health.READ_MEDICAL_DATA_LABORATORY_RESULTS,health.READ_MEDICAL_DATA_MEDICATIONS,health.READ_OXYGEN_SATURATION,health.READ_RESTING_HEART_RATE,health.READ_SLEEP,health.READ_STEPS,health.READ_TOTAL_CALORIES_BURNED,health.READ_WEIGHT,health.WRITE_HEART_RATE_VARIABILITY,health.WRITE_MEDICAL_DATA,io.github.ibd_tools.ibdhealth.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a</nativecode></package></application></fdroid>
